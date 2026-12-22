@@ -4,7 +4,7 @@ version = "0.2.0"
 edition = "2024"
 rust-version = "1.88"
 description = "待办投递 PC 接收端：在局域网内接收手机导出的待办，按项目保存为 Markdown"
-license = "MIT"
+license-file = "../LICENSE"
 publish = false
 
 [lib]

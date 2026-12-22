@@ -1,0 +1,35 @@
+Source Available License with Anthropic Exclusion, version 1.0
+
+Copyright (c) Terryxtl
+
+This license covers only original project material in this version that
+Terryxtl has authority to license (the Software). Third-party material,
+including dependencies, datasets and separately licensed contributions,
+remains subject to its own terms. This license does not revoke rights
+previously granted under other licenses.
+
+Subject to all conditions below, permission is granted, free of charge, to
+any person obtaining a copy of the Software to use, copy, modify, merge,
+publish, distribute, sublicense and sell copies of the Software, and to
+permit recipients to do so under the same conditions.
+
+1. Include the copyright notice and this entire license in all copies or
+   substantial portions of the Software. No sublicense may remove or
+   circumvent these restrictions.
+2. No rights are granted to Anthropic, PBC or any entity controlling,
+   controlled by or under common control with it (Anthropic). No person
+   may exercise these rights on behalf of or at the direction of Anthropic.
+3. You may not use or supply the Software to train, fine-tune, evaluate
+   or improve Anthropic models, products or services, including Claude.
+4. Independent developers may use Claude, Claude Code and similar tools
+   for their own development, including transient processing by Anthropic
+   solely to provide that assistance. This narrow exception permits no
+   independent reuse by Anthropic or use for the purposes in section 3.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
